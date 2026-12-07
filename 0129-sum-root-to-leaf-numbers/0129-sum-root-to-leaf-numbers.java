@@ -16,22 +16,22 @@
 class Solution {
     int ans = 0;
     public int sumNumbers(TreeNode root) {
-        fun(root , "");
+        fun(root , 0);
         return ans;
     }
 
-    public void fun(TreeNode root , String str){
+    public void fun(TreeNode root, int sum){
         if(root == null) return;
 
-        str += root.val;
+        sum = (sum*10) + root.val ;
 
         if(root.left == null && root.right == null){
-            ans += Integer.parseInt(str);
+            ans += sum;
             return;
         }
 
-        fun(root.left , str);
-        fun(root.right , str);
+        fun(root.left , sum);
+        fun(root.right , sum);
 
         return;
     }
