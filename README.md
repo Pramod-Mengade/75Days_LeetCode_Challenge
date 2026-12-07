@@ -313,6 +313,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 | [0145-binary-tree-postorder-traversal](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -325,6 +326,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 | [0145-binary-tree-postorder-traversal](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 ## Binary Tree
 |  |
 | ------- |
@@ -338,6 +340,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 | [0145-binary-tree-postorder-traversal](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0145-binary-tree-postorder-traversal) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+| [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 ## Breadth-First Search
 |  |
 | ------- |
