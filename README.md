@@ -78,6 +78,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0007-reverse-integer) |
 | [0202-happy-number](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0202-happy-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0628-maximum-product-of-three-numbers) |
@@ -241,6 +242,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0141-linked-list-cycle](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0142-linked-list-cycle-ii) |
@@ -298,6 +300,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0002-add-two-numbers) |
 | [0206-reverse-linked-list](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0234-palindrome-linked-list) |
 ## Tree
