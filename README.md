@@ -115,6 +115,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0005-longest-palindromic-substring) |
 | [0014-longest-common-prefix](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0020-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0076-minimum-window-substring) |
@@ -187,6 +188,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0018-4sum) |
@@ -272,6 +274,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0053-maximum-subarray) |
 | [0152-maximum-product-subarray](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0152-maximum-product-subarray) |
 | [0918-maximum-sum-circular-subarray](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0918-maximum-sum-circular-subarray) |
@@ -379,4 +382,8 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 |  |
 | ------- |
 | [0113-path-sum-ii](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0113-path-sum-ii) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
