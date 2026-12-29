@@ -246,6 +246,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 | ------- |
 | [0002-add-two-numbers](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0002-add-two-numbers) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0021-merge-two-sorted-lists](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0142-linked-list-cycle-ii) |
 | [0206-reverse-linked-list](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0206-reverse-linked-list) |
@@ -304,6 +305,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0234-palindrome-linked-list) |
 ## Tree
