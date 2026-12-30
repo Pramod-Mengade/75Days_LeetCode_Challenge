@@ -325,6 +325,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -341,6 +342,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -358,6 +360,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -366,6 +369,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 | [0102-binary-tree-level-order-traversal](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0112-path-sum) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## Binary Lifting
 |  |
 | ------- |
