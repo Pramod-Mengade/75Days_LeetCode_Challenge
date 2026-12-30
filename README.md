@@ -20,6 +20,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 | [0053-maximum-subarray](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0057-insert-interval) |
+| [0066-plus-one](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0066-plus-one) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0136-single-number](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0136-single-number) |
@@ -80,6 +81,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 | ------- |
 | [0002-add-two-numbers](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0007-reverse-integer) |
+| [0066-plus-one](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0066-plus-one) |
 | [0202-happy-number](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0202-happy-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0628-maximum-product-of-three-numbers) |
 | [1903-largest-odd-number-in-string](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/1903-largest-odd-number-in-string) |
