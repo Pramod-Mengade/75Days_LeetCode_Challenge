@@ -8,6 +8,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 | ------- |
 | [0001-two-sum](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0016-3sum-closest) |
@@ -168,6 +169,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0011-container-with-most-water) |
 | [1903-largest-odd-number-in-string](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/1903-largest-odd-number-in-string) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
@@ -191,6 +193,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0005-longest-palindromic-substring) |
+| [0011-container-with-most-water](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0018-4sum) |
