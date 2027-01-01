@@ -32,6 +32,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 | [0209-minimum-size-subarray-sum](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0217-contains-duplicate) |
 | [0287-find-the-duplicate-number](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0287-find-the-duplicate-number) |
+| [0414-third-maximum-number](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0414-third-maximum-number) |
 | [0525-contiguous-array](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0525-contiguous-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0540-single-element-in-a-sorted-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0628-maximum-product-of-three-numbers) |
@@ -100,6 +101,7 @@ A collection of my daily LeetCode solutions in Java as part of the 75 Days LeetC
 | [0056-merge-intervals](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0056-merge-intervals) |
 | [0217-contains-duplicate](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0242-valid-anagram) |
+| [0414-third-maximum-number](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0414-third-maximum-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0628-maximum-product-of-three-numbers) |
 | [0977-squares-of-a-sorted-array](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Pramod-Mengade/75Days_LeetCode_Challenge/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
